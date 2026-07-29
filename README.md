@@ -5,13 +5,13 @@ the product's own repository is elsewhere and stays private.
 
 ## What's here
 
-`Workley-0.1.0-beta.1.dmg` — macOS 14+, Apple Silicon.
+`Workley-0.1.0-beta.2.dmg` — macOS 14+, Apple Silicon.
 
 Verify what you downloaded before you run it:
 
 ```
-shasum -a 256 Workley-0.1.0-beta.1.dmg
-f057c1357e90c5d7c4ac8dba374e0ef9be35e9dca5ad1d6509c02aeae7c5b36d
+shasum -a 256 Workley-0.1.0-beta.2.dmg
+1af5caf4ce9db41c50454c57d02e09324871af6c0cd8656cfdb8cc8f70df805e
 ```
 
 ## Two things to know before installing
